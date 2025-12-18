@@ -813,7 +813,8 @@
     "language": {
       "title": "选择语言",
       "zh-CN": "简体中文",
-      "en": "English"
+      "en": "English",
+      "ru": "Русский"
     },
     "toggles": {
       "allowInterrupt": "允许打断",

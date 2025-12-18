@@ -26,7 +26,7 @@
     window.i18nInitialized = true;
 
     // 支持的语言列表
-    const SUPPORTED_LANGUAGES = ['zh-CN', 'en'];
+    const SUPPORTED_LANGUAGES = ['zh-CN', 'en', 'ru'];
 
     // 获取浏览器语言（同步，作为 fallback）
     function getBrowserLanguage() {
@@ -48,13 +48,16 @@
             if (langCode === 'en') {
                 return 'en';
             }
+            if (langCode === 'ru'){
+                return 'ru'
+            }
             if (langCode === 'zh') {
                 return 'zh-CN';
             }
         }
 
         // 3. 默认返回中文
-        return 'zh-CN';
+        return 'en';
     }
 
     // 从 Steam API 获取语言设置（异步）
